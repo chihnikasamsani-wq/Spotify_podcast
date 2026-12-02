@@ -1,0 +1,4 @@
+guardrail,control,treatment,rel_change_pct,rel_ci_low,rel_ci_high,p_harm_one_sided,rule,stat_sig_harm,threshold_breached,BREACHED
+App crashes / user-day,0.016115411681914143,0.019144307469180565,18.795025824041865,-2.866444150625569,40.456495798709305,0.03181492125221417,Flag if significantly higher OR rel. increase > +10%,True,True,True
+Music minutes / user-day,38.54251231527094,38.47331399564902,-0.17953764678309003,-3.856981321279312,3.4979060277131317,0.46192244536503374,Flag if rel. decline > 3%,False,False,False
+Active-day rate,0.6950035186488389,0.7073966642494561,1.7831773894772196,-0.5676101644756539,4.133964943430094,0.9330376119714137,Flag if any significant decline,False,False,False

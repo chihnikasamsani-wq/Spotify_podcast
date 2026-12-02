@@ -1,0 +1,39 @@
+{
+  "decision": "ITERATE: fix guardrail issue, then re-test",
+  "srm": {
+    "chi2": 0.45,
+    "p": 0.502334954360502,
+    "control": 1015,
+    "treatment": 985
+  },
+  "primary": {
+    "metric": "Avg daily podcast minutes / user",
+    "test": "Welch t",
+    "control": 10.348311048557353,
+    "treatment": 11.423778100072516,
+    "abs_diff": 1.0754670515151634,
+    "ci_diff_low": 0.2105588530467435,
+    "ci_diff_high": 1.9403752499835834,
+    "rel_lift_pct": 10.392681921414537,
+    "rel_ci_low_pct": 1.673845428079268,
+    "rel_ci_high_pct": 19.111518414749806,
+    "stat": 2.4371550931097876,
+    "p_two_sided": 0.01489381948878138,
+    "p_harm_higher": 0.00744690974439069,
+    "p_harm_lower": 0.9925530902556093,
+    "cohens_d": 0.10915106627115005,
+    "n_c": 1015,
+    "n_t": 985
+  },
+  "robust": {
+    "mannwhitney_p": 0.057731127016704104,
+    "boot_ci_low": 0.23536548401961954,
+    "boot_ci_high": 1.9112561728174526
+  },
+  "mde": {
+    "d": 0.12536490968249336,
+    "min": 1.1194969998917994,
+    "rel_pct": 10.818161481992439,
+    "sd_control": 8.929907122552109
+  }
+}

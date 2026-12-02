@@ -1,0 +1,6 @@
+step,stage,rows_after,rows_removed
+1,Raw activity rows,19741,0
+2,Drop exact duplicate user-days,19663,78
+3,Drop orphan rows (User_ID not in map),19643,20
+4,"Drop impossible podcast minutes (> 1,440)",19631,12
+5,"Retained rows with NULL podcast minutes (reported, not dropped)",19631,0

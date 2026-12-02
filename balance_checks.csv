@@ -1,0 +1,4 @@
+covariate,test,statistic,p_value,verdict
+Region,chi-square (df=4),11.080245999137889,0.025676810052820145,nominal imbalance (not significant after Bonferroni)
+Premium_Status,chi-square (df=1),0.004456907487862745,0.9467727087522845,balanced
+Account_Age_Days,Welch t-test,-1.4839528111743836,0.13798190402273205,balanced
