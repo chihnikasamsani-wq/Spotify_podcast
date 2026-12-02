@@ -121,8 +121,9 @@ Direction is mostly positive, but no segment survives multiple-testing correctio
 |---|---|
 | `01_data_cleaning.sql` | Commented SQLite script: audit, cleaning log, user-level metric CTEs, variant summary, novelty queries (13 statements, run with 0 errors) |
 | `02_spotify_ab_analysis.ipynb` | Executed notebook: SQL run, cleaning log, SRM/balance, tests, segments, power, charts, decision logic |
-| `charts/01_srm_check.png`, `02_lift_with_ci.png`, `03_guardrails.png` | The three requested charts (`04_daily_trend.png` is the optional novelty chart) |
-| `data/` | The two input CSVs (the provided dataset; no simulated data was generated) |
-| `*_results.csv`, `balance_checks.csv`, `cleaning_log.csv`, `user_metrics.csv`, `results.json` | Exported tables behind every number above |
+| `01_srm_check.png`, `02_lift_with_ci.png`, `03_guardrails.png`, `04_daily_trend.png` | Visualization charts for SRM check, metric lift with 95% CIs, guardrails, and daily novelty trend |
+| `users_experiment_map.csv`, `daily_user_activity.csv` | Input datasets (2,000 enrolled users and 19,741 daily activity rows) |
+| `*_results.csv`, `balance_checks.csv`, `cleaning_log.csv`, `user_metrics.csv`, `results.json` | Exported summary tables and statistical outputs |
 
 **To reproduce:** `pip install pandas numpy scipy statsmodels matplotlib seaborn jupyter`, then run the notebook from this folder.
+
