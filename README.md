@@ -1,4 +1,9 @@
-# EXP-PODVID-014: Podcast Video-First Discovery Feed A/B Test
+**Author:** samsani chihnika 
+**Program:** Internmo Virtual Internship — Data Science / Analytics  
+**Project:** Spotify Podcast Pulse — Video-First Discovery & A/B Experiment Analytics
+**Experiment ID:** PROJ-SPOT-261029
+
+---
 
 **Spotify Podcasts Growth | Product Analytics read-out**
 
